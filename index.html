@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPvASN Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 28px; }
+  .muted { color: #888; }
+</style>
+</head>
+<body>
+<h1>IPvASN Privacy Policy</h1>
+<p class="muted">Last updated: 27 November 2026</p>
+
+<p>IPvASN is a browser extension that shows the IP address, AS number and ISP of the servers a web page connects to. It has no user accounts, no analytics, no advertising and no server operated by the developer. The developer receives no data from the extension.</p>
+
+<h2>What the extension reads</h2>
+<p>IPvASN observes the web requests made by your browser tabs to record each request's domain, server IP address, request type and transfer size. It does not read page content, form input, cookies, passwords or browsing history.</p>
+
+<h2>What stays on your device</h2>
+<p>The list of domains and IPs for each open tab is kept in the browser's session storage and is deleted when the tab or browser closes. Live traffic figures are kept only in memory. Your settings (lookup source and optional ipinfo.io token) are kept in the browser's sync storage, which your browser may sync across your own devices if browser sync is on. Cached lookup results (AS number, ISP name, country, network prefix) are stored locally and expire after 7 days. You can clear the cache at any time on the settings page.</p>
+
+<h2>What is sent to third parties</h2>
+<p>To show the AS number and ISP, the extension looks up server IP addresses with an external service, only when you open the IPvASN popup and only for the tab it is opened for. Private and local network addresses are never looked up. All lookups use HTTPS.</p>
+<ul>
+  <li><strong>Team Cymru IP-to-ASN (default):</strong> the IP is sent as a DNS query to Cloudflare DNS-over-HTTPS (cloudflare-dns.com), or Google Public DNS (dns.google) as a fallback, which resolve it through Team Cymru's DNS service.</li>
+  <li><strong>ipinfo.io (optional):</strong> if you select it, the IP and your optional ipinfo.io token are sent to ipinfo.io.</li>
+</ul>
+<p>These services receive the server IP addresses being looked up and, like any website, your own IP address as part of the connection. Their own privacy policies apply. The extension sends no other information to them.</p>
+
+<h2>Use of data</h2>
+<p>Data is used only to show the extension's features to you. It is not sold, not transferred for advertising or credit purposes, and not used for anything unrelated to the extension's single purpose.</p>
+
+<h2>Changes</h2>
+<p>Changes to this policy will be posted on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions: vyls.project@gmail.com</p>
+</body>
+</html>
